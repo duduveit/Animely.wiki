@@ -39,5 +39,11 @@
 </table>
 
 </ul>
+
+<h2 align="center">Sumário</h2>
+<ul>
+  <li> <a href="https://github.com/duduveit/Animely/wiki/Levantamento-de-requisitos">Levantamento de requisitos</a>
+</ul>
+
 </body>
 </html>
