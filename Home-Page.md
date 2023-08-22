@@ -2,8 +2,8 @@
 <html>
 
 <body>
-<h1 align="center"> Laboratório de Engenharia de Software 🌸 </h1>
-<h2 align="center">Etapas do desenvolvimento dos projetos</h2>
+<h1 align="center"> 🌸 Animely 🌸 </h1>
+<h2 align="center">Etapas do desenvolvimento do projeto</h2>
 
 <table border="4", style="width:100%", align="center">
     <tr>
