@@ -44,6 +44,7 @@
 <ul>
   <li> <a href="https://github.com/duduveit/Animely/wiki/Defini%C3%A7%C3%A3o-de-demanda-de-desenvolvimento">Definição de demanda de desenvolvimento</a>
   <li> <a href="https://github.com/duduveit/Animely/wiki/Levantamento-de-requisitos">Levantamento de requisitos</a>
+  <li> <a href=https://github.com/duduveit/Animely/wiki/Diagramas-UML">Diagramas UML</a>
 </ul>
 
 </body>
