@@ -1,5 +1,5 @@
 # Diagrama de Caso de Uso
-![caso de uso](https://github.com/duduveit/Animely/assets/83614505/d53e2d73-070b-4660-973d-75e9309def63)
+![caso de uso](https://github.com/duduveit/Animely/assets/84543379/379784c0-54ce-47a4-9a84-fecd1af088a9)
 
 
 # Modelo de Domínio
