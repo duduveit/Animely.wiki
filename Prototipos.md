@@ -5,7 +5,6 @@
 <h1 align="center"> Código Inicial C#: Manager.cs </h1>
 
 
-
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
