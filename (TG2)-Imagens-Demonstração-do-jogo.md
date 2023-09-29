@@ -31,11 +31,19 @@
 
 ![animely6](https://github.com/duduveit/Animely/assets/83624858/3305648d-b80a-4ef5-a540-371fe990c7c5)
 
+<h1 align="center">Acertar Palavra</h1>
+
 ![animely7](https://github.com/duduveit/Animely/assets/83624858/95246acb-99fd-4d02-ba92-7fd61a2059af)
+
+<h1 align="center">Iniciar Novo Jogo</h1>
 
 ![animely8](https://github.com/duduveit/Animely/assets/83624858/990ae05a-dc01-4cea-9a94-c40d8e2f6d10)
 
+<h1 align="center">Perder o jogo</h1>
+
 ![animely9](https://github.com/duduveit/Animely/assets/83624858/b599c5d8-e0d1-48b2-a584-32712ac5fc79)
+
+<h1 align="center">Lista de Palavras</h1>
 
 
 
