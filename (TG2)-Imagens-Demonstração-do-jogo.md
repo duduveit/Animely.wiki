@@ -27,7 +27,6 @@ Laranja significa que possui a letra e a letra está na posição correta.
 
 ![animely9](https://github.com/duduveit/Animely/assets/83624858/b599c5d8-e0d1-48b2-a584-32712ac5fc79)
 
-</body>
-</html>
+
 
 
