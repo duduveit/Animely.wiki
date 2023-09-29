@@ -3,6 +3,11 @@
 
 <body>
 <h1 align="center"> Regras do Jogo </h1>
+O Jogo "Animely", se assemelha a um jogo da forca, ao iniciar um jogo uma nome de personagem aleatório será escolhido, todos os nomes escolhidos tem 5 letras. Você possui 6 tentativas para acertar esse nome, representada pelas as linhas, você pode digitar qualquer palavra com 5 letras e tentar adivinhar isso vai consumir uma chance, mesmo se errar a palavra o jogo mostrará quais letras fazem parte ou não da palavra, juntamente com sua posição:
+de acordo com as seguintes cores que são usadas para demonstrar as diferentes letras que fazem parte ou não da palavra a ser adivinhada:
+</h1>Preto, indica que a letra não faz parte da palavra.</h1>
+</h1>Amarelo, indica que a letra faz parte da palavra, mas está no lugar errado.</h1>
+</h1>Azul, Indica que a letra faz parte da palavra e está no lugar certo.</h1>
 
 <h1 align="center"> Controles </h1>
 
