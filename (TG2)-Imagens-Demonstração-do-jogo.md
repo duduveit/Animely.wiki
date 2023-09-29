@@ -11,6 +11,7 @@
 Vermelho significa que não possui a letra.
 Rosa significa que possui a letra, mas a posição está errada.
 Laranja significa que possui a letra e a letra está na posição correta.
+
 ![Animely2](https://github.com/duduveit/Animely/assets/83624858/dd06936d-3d2a-466e-8968-3bbf1102851a)
 
 ![animely3](https://github.com/duduveit/Animely/assets/83624858/463c6f52-ed73-4382-8dd5-69a37f41f1b9)
