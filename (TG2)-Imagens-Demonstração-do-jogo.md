@@ -8,7 +8,8 @@
 
 <h1 align="center"> Interface Inicial </h1>
 
-![Animely1](https://github.com/duduveit/Animely/assets/83624858/7d9b873b-5151-416c-9ee3-d407db530dcd)
+![Animely1](https://github.com/duduveit/Animely/assets/83624858/d2be5360-4b9c-43d9-abf7-4326c8a002e0)
+
 
 <h1 align="center"> Mexer seta a direita</h1>
 
