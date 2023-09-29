@@ -4,16 +4,16 @@
 <body>
 <h1 align="center"> Regras do Jogo </h1>
 
+<h1 align="center"> Controles </h1>
 
 <h1 align="center"> Interface Inicial </h1>
 ![Animely1](https://github.com/duduveit/Animely/assets/83624858/7d9b873b-5151-416c-9ee3-d407db530dcd)
 
-<h1 align="center"> Interface Digitar Letras </h1>
-Vermelho significa que não possui a letra.
-Rosa significa que possui a letra, mas a posição está errada.
-Laranja significa que possui a letra e a letra está na posição correta.
+<h1 align="center"> Mexer seta a direita</h1>
 
 ![Animely2](https://github.com/duduveit/Animely/assets/83624858/411d0a87-aa23-4c55-b51a-7aa6f18e3c3c)
+
+<h1 align="center"> Mexer seta a esquerda</h1>
 
 ![animely3](https://github.com/duduveit/Animely/assets/83624858/463c6f52-ed73-4382-8dd5-69a37f41f1b9)
 
