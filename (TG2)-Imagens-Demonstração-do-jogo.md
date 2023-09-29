@@ -2,9 +2,10 @@
 <html>
 
 <body>
+<h1 align="center"> Regras do Jogo </h1>
+
+
 <h1 align="center"> Interface Inicial </h1>
-
-
 ![Animely1](https://github.com/duduveit/Animely/assets/83624858/7d9b873b-5151-416c-9ee3-d407db530dcd)
 
 <h1 align="center"> Interface Digitar Letras </h1>
