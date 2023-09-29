@@ -11,13 +11,15 @@
 ![Animely1](https://github.com/duduveit/Animely/assets/83624858/d2be5360-4b9c-43d9-abf7-4326c8a002e0)
 
 
-<h1 align="center"> Mexer seta a direita</h1>
+<h1 align="center">Mexer seta a direita</h1>
 
 ![Animely2](https://github.com/duduveit/Animely/assets/83624858/411d0a87-aa23-4c55-b51a-7aa6f18e3c3c)
 
-<h1 align="center"> Mexer seta a esquerda</h1>
+<h1 align="center">Mexer seta a esquerda</h1>
 
 ![animely3](https://github.com/duduveit/Animely/assets/83624858/463c6f52-ed73-4382-8dd5-69a37f41f1b9)
+
+<h1 align="center">Escrever letra em espaço escolhido</h1>
 
 ![animely4](https://github.com/duduveit/Animely/assets/83624858/d65de6b5-aba8-451d-a2cd-367ccbccfd90)
 
