@@ -13,6 +13,10 @@ Por jogo você pode pedir uma dica, que mostrará uma letra que faz parte da pal
 
 
 <h1 align="center"> Controles </h1>
+Para pressionar os botões que iram digitar as letras, o jogador pode clicar com o mouse ou pode pressionar as teclas correspondentes no teclado, ou seja, se pressionar a tecla "A" no teclado, o botão "A" será pressionado no jogo.
+Para pedir dica o jogador deve clicar no botão de "DICA" na tela, utilizando o mouse.
+O jogador pode escolher qual letra da palavra ele pode inserir utilizando as setas para esquerda e direita para retornar ou avançar na entre as letras da palavra.
+Além disso o jogo permite utilizar a tecla "backspace" , para apagar uma letra escrita por engano, as teclas "return" e "enter", para você confirmar a palavra que será enviada, e a tecla "escape" para finalizar o jogo.
 
 <h1 align="center"> Interface Inicial </h1>
 
