@@ -23,7 +23,11 @@
 
 ![animely4](https://github.com/duduveit/Animely/assets/83624858/d65de6b5-aba8-451d-a2cd-367ccbccfd90)
 
+<h1 align="center">Tentar Adivinhar a Palavra</h1>
+
 ![animely5](https://github.com/duduveit/Animely/assets/83624858/635a5087-4e36-4354-864b-e7b502a3d699)
+
+<h1 align="center">Pedir Dica</h1>
 
 ![animely6](https://github.com/duduveit/Animely/assets/83624858/3305648d-b80a-4ef5-a540-371fe990c7c5)
 
