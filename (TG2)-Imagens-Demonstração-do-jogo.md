@@ -18,6 +18,16 @@ Para pedir dica o jogador deve clicar no botão de "DICA" na tela, utilizando o 
 O jogador pode escolher qual letra da palavra ele pode inserir utilizando as setas para esquerda e direita para retornar ou avançar na entre as letras da palavra.
 Além disso o jogo permite utilizar a tecla "backspace" , para apagar uma letra escrita por engano, as teclas "return" e "enter", para você confirmar a palavra que será enviada, e a tecla "escape" para finalizar o jogo.
 
+<h1 align="center">Funcionamento do código</h1>
+O Jogo foi desenvolvido com o unity, utilizando de scripts em c#, e aproveitando de ferramentas disponibilizadas do unity, principalmente para desenhar e pintar a tela, o programa dos botões, além do fato que toda a lista de palavras possiveis está declarada como o a lista " Word List".
+o jogo tem dois scripts sendo o principal deles o "Manager.cs", que possui as funções: para escrever a palavra (SetLetter), pedir dica (Dica),"caminhar" pela palavra com as setas(são duas funções dentro de update), de poder escrever as letras pelo teclado (basicamente o Update inteiro), para confirmar a palavra e analizar a palavra enviada (Enter), para apagar uma Letra(Backspace).
+E o "KeyButtons.cs", que é bem simples e só serve para pintar as letras já pressionadas de acordo com o jogo, para facilitar na visualização do problema.
+No "Manager.cs", também possuem duas lista a "WordList" e a "categoria", ambas tem o mesmo tamanho, ao jogo começar um número aleatório entre 0 e o ultimo elemento da lista é escolhido e chamado de Index, em sequencia o Index é usado para pegar a palavra e sua respectiva categoria, por exemplo WordList[Index]="GOHAN" , categoria[Index]="Dragon Ball", e isso da o inicio ao jogo.
+já o sistema para ler a palavra digitada é simples, a palavra escolhida no caso "GOHAN", é transformada em um array de char de tamanho =5, aonde array[0]='G',array[1]='O',array[2]='H',array[3]='A',array[4]='N', e um novo array, que chamaremos de "array2" é criado contendo a sua palavra digitada, ao apertar Enter o jogo verifica se todos os espaços do array2 estão preenchidos, senão nada acontece, caso todos os espaços do array2 estejam preenchidos, ele compara os dois arrays de acordo com seus índices, por exemplo: Você escreveu 'GOANL".
+ele primeiramente verifica quais palavras você acertou, então: array[0]==array2[0], se verdade pinta azul, depois ele verifica se existe na palavra, mas em outra posição, se verdade pinta de amarelo, caso nenhum dos casos pinta de preto.
+Se todos estirem corretos o jogo acaba.
+
+
 <h1 align="center"> Interface Inicial </h1>
 
 ![Animely1](https://github.com/duduveit/Animely/assets/83624858/d2be5360-4b9c-43d9-abf7-4326c8a002e0)
