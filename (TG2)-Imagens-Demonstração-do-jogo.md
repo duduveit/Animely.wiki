@@ -27,17 +27,20 @@ já o sistema para ler a palavra digitada é simples, a palavra escolhida no cas
 ele primeiramente verifica quais palavras você acertou, então: array[0]==array2[0], se verdade pinta azul, depois ele verifica se existe na palavra, mas em outra posição, se verdade pinta de amarelo, caso nenhum dos casos pinta de preto.
 Se todos estirem corretos o jogo acaba.
 
-
+<h1 align="center"> Demonstração do Jogo </h1>
 <h1 align="center"> Interface Inicial </h1>
+Essa imagem mostra um exemplo de como o jogo se inicia, você ainda possui todas as chances, tem um quadrado pintado de rosa, para indicar aonde vai surgir a próxima letra que você digitar, com o nome do anime escrito no topo da tela.
 
 ![Animely1](https://github.com/duduveit/Animely/assets/83624858/d2be5360-4b9c-43d9-abf7-4326c8a002e0)
 
 
 <h1 align="center">Mexer seta a direita</h1>
+Aqui apertamos duas vezes a seta para direita para escrever na letra na terceira posição.
 
 ![Animely2](https://github.com/duduveit/Animely/assets/83624858/411d0a87-aa23-4c55-b51a-7aa6f18e3c3c)
 
 <h1 align="center">Mexer seta a esquerda</h1>
+Aqui apertamos uma vez a seta para esquerda retornando uma posição e ficando da segunda posição
 
 ![animely3](https://github.com/duduveit/Animely/assets/83624858/463c6f52-ed73-4382-8dd5-69a37f41f1b9)
 
