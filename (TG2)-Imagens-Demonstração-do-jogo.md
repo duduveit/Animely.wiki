@@ -26,6 +26,7 @@ No "Manager.cs", também possuem duas lista a "WordList" e a "categoria", ambas 
 já o sistema para ler a palavra digitada é simples, a palavra escolhida no caso "GOHAN", é transformada em um array de char de tamanho =5, aonde array[0]='G',array[1]='O',array[2]='H',array[3]='A',array[4]='N', e um novo array, que chamaremos de "array2" é criado contendo a sua palavra digitada, ao apertar Enter o jogo verifica se todos os espaços do array2 estão preenchidos, senão nada acontece, caso todos os espaços do array2 estejam preenchidos, ele compara os dois arrays de acordo com seus índices, por exemplo: Você escreveu 'GOANL".
 ele primeiramente verifica quais palavras você acertou, então: array[0]==array2[0], se verdade pinta azul, depois ele verifica se existe na palavra, mas em outra posição, se verdade pinta de amarelo, caso nenhum dos casos pinta de preto.
 Se todos estirem corretos o jogo acaba.
+Os Scripts usados descritos acima podem ser encontrado na aba Codes deste repositório do github.
 
 <h1 align="center"> Demonstração do Jogo </h1>
 <h1 align="center"> Interface Inicial </h1>
@@ -55,21 +56,34 @@ Aqui escrevemos um nome aleatório, no caso "LUCAS", o que demonstrou q tem um '
 ![animely5](https://github.com/duduveit/Animely/assets/83624858/635a5087-4e36-4354-864b-e7b502a3d699)
 
 <h1 align="center">Pedir Dica</h1>
-Após mais uma tentativa para acertar o lugar da letra 'U', resolvemos pedir uma dica, clicando no botão dica, o que revelou que a segunda letra é 'O'.
+Após mais uma tentativa para acertar o lugar da letra 'U', resolvemos pedir uma dica, clicando no botão dica, o que revelou que a segunda letra é 'O', a dica só pode ser usada uma vez por jogo.
 
 ![animely6](https://github.com/duduveit/Animely/assets/83624858/3305648d-b80a-4ef5-a540-371fe990c7c5)
 
 <h1 align="center">Acertar Palavra</h1>
+Após mais duas tentativas, conseguimos acertar o nome, fazendo o jogo acabar e nossa única opção é sair do jogo utilizando o "esc" do teclado.
 
 ![animely7](https://github.com/duduveit/Animely/assets/83624858/95246acb-99fd-4d02-ba92-7fd61a2059af)
 
 <h1 align="center">Iniciar Novo Jogo</h1>
+Aqui iniciamos um novo jogo, pedimos uma dica, mas iremos perder de proposito para mostrar o que ocorre.
 
 ![animely8](https://github.com/duduveit/Animely/assets/83624858/990ae05a-dc01-4cea-9a94-c40d8e2f6d10)
 
 <h1 align="center">Perder o jogo</h1>
+Quanto suas chances acabam o jogo finaliza e você só pode sair do jogo com a tecla "esc",
 
 ![animely9](https://github.com/duduveit/Animely/assets/83624858/b599c5d8-e0d1-48b2-a584-32712ac5fc79)
+
+<h1 align="center">Escrevendo Palavra</h1>
+Aqui escrevemos uma palavra qualquer para mostrar a função backspace.
+
+![animely10](https://github.com/duduveit/Animely/assets/83624858/2dadfa54-2b9b-40da-8708-294ebf75acdd)
+
+<h1 align="center">Backspace</h1>
+Após clicar na tecla "backspace",a letra do espaço anterior ao selecionado é deletado, e você retorna uma posição.
+
+![animely11](https://github.com/duduveit/Animely/assets/83624858/796e7e82-d062-4802-9107-c4de8e7f1c4a)
 
 <h1 align="center">Lista de Palavras</h1>
 
