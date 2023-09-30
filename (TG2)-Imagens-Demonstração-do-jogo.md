@@ -5,7 +5,7 @@
 <h1 align="center"> Regras do Jogo </h1>
 O Jogo "Animely", se assemelha a um jogo da forca, ao iniciar um jogo um nome de personagem aleatório será escolhido, todos os nomes escolhidos tem 5 letras,além disso para ajudar o jogador e mostrado no pode da tela de qual anime o personagem faz parte. Você possui 6 tentativas para acertar esse nome, representada pelas as linhas, você pode digitar qualquer palavra com 5 letras e tentar adivinhar isso vai consumir uma chance, mesmo se errar a palavra o jogo mostrará quais letras fazem parte ou não da palavra, juntamente com sua posição:
 de acordo com as seguintes cores que são usadas para demonstrar as diferentes letras que fazem parte ou não da palavra a ser adivinhada:
-Preto, indica que a letra não faz parte da palavra.
+Preto, indica que a letra não faz parte da palavra.<br>
 Amarelo, indica que a letra faz parte da palavra, mas está no lugar errado.
 Azul, Indica que a letra faz parte da palavra e está no lugar certo.
 Por jogo você pode pedir uma dica, que mostrará uma letra que faz parte da palavra e está no lugar certo.
