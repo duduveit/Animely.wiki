@@ -88,5 +88,40 @@ Após clicar na tecla "backspace",a letra do espaço anterior ao selecionado é 
 <h1 align="center">Lista de Palavras</h1>
 
 
+<table border="4", style="width:100%", align="center">
+    <tr>
+        <th>indice</th>
+        <th>Nome</th>
+        <th>Anime</th>
+    </tr>
+    <tr>
+        <td>Eduardo Veit Ferrão</td>
+        <td>32150180</td>
+        <td>32150180@mackenzista.com.br</td>
+    </tr>
+    <tr>
+        <td>Leonardo Biagiotti Beloti</td>
+        <td>32160062</td>
+        <td>lb.beloti@gmail.com</td>
+    </tr>
+    <tr>
+        <td>Lucas Damasceno da Cunha Lima</td>
+        <td>32132611</td>
+        <td>32132611@mackenzista.com.br</td>
+    </tr>
+<tr>
+        <td>Lucas Iudi Corregliano Gallinari</td>
+        <td>32138628</td>
+        <td>32138628@mackenzista.com.br</td>
+    </tr>
+<tr>
+        <td>Yiou Wu</td>
+        <td>32123213</td>
+        <td>32123213@mackenzista.com.br</td>
+    </tr>
+</table>
+
+</ul>
+
 
 
