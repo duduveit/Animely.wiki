@@ -45,6 +45,7 @@ Aqui apertamos uma vez a seta para esquerda retornando uma posição e ficando d
 ![animely3](https://github.com/duduveit/Animely/assets/83624858/463c6f52-ed73-4382-8dd5-69a37f41f1b9)
 
 <h1 align="center">Escrever letra em espaço escolhido</h1>
+Aqui escrevemos a letra desejada na segunda posição e avançamos um espaço usando a seta para a direita.
 
 ![animely4](https://github.com/duduveit/Animely/assets/83624858/d65de6b5-aba8-451d-a2cd-367ccbccfd90)
 
