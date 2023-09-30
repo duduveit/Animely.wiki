@@ -3,30 +3,30 @@
 
 <body>
 <h1 align="center"> Regras do Jogo </h1>
-O Jogo "Animely", se assemelha a um jogo da forca, ao iniciar um jogo um nome de personagem aleatório será escolhido, todos os nomes escolhidos tem 5 letras,além disso para ajudar o jogador e mostrado no pode da tela de qual anime o personagem faz parte. Você possui 6 tentativas para acertar esse nome, representada pelas as linhas, você pode digitar qualquer palavra com 5 letras e tentar adivinhar isso vai consumir uma chance, mesmo se errar a palavra o jogo mostrará quais letras fazem parte ou não da palavra, juntamente com sua posição:
+O Jogo "Animely", se assemelha a um jogo da forca, ao iniciar um jogo um nome de personagem aleatório será escolhido, todos os nomes escolhidos tem 5 letras, além disso para ajudar o jogador e mostrado no pode da tela de qual anime o personagem faz parte. Você possui 6 tentativas para acertar esse nome, representada pelas as linhas, você pode digitar qualquer palavra com 5 letras e tentar adivinhar isso vai consumir uma chance, mesmo se errar a palavra o jogo mostrará quais letras fazem parte ou não da palavra, juntamente com sua posição:
 de acordo com as seguintes cores que são usadas para demonstrar as diferentes letras que fazem parte ou não da palavra a ser adivinhada:
 Preto, indica que a letra não faz parte da palavra.<br>
-Amarelo, indica que a letra faz parte da palavra, mas está no lugar errado.
-Azul, Indica que a letra faz parte da palavra e está no lugar certo.
-Por jogo você pode pedir uma dica, que mostrará uma letra que faz parte da palavra e está no lugar certo.
+Amarelo, indica que a letra faz parte da palavra, mas está no lugar errado.<br>
+Azul, Indica que a letra faz parte da palavra e está no lugar certo.<br>
+Por jogo você pode pedir uma dica, que mostrará uma letra que faz parte da palavra e está no lugar certo.<br>
  
 
 
 <h1 align="center"> Controles </h1>
-Para pressionar os botões que iram digitar as letras, o jogador pode clicar com o mouse ou pode pressionar as teclas correspondentes no teclado, ou seja, se pressionar a tecla "A" no teclado, o botão "A" será pressionado no jogo.
-Para pedir dica o jogador deve clicar no botão de "DICA" na tela, utilizando o mouse.
-O jogador pode escolher qual letra da palavra ele pode inserir utilizando as setas para esquerda e direita para retornar ou avançar na entre as letras da palavra.
-Além disso o jogo permite utilizar a tecla "backspace" , para apagar uma letra escrita por engano, as teclas "return" e "enter", para você confirmar a palavra que será enviada, e a tecla "escape" para finalizar o jogo.
+Para pressionar os botões que iram digitar as letras, o jogador pode clicar com o mouse ou pode pressionar as teclas correspondentes no teclado, ou seja, se pressionar a tecla "A" no teclado, o botão "A" será pressionado no jogo.<br>
+Para pedir dica o jogador deve clicar no botão de "DICA" na tela, utilizando o mouse.<br>
+O jogador pode escolher qual letra da palavra ele pode inserir utilizando as setas para esquerda e direita para retornar ou avançar na entre as letras da palavra.<br>
+Além disso o jogo permite utilizar a tecla "backspace" , para apagar uma letra escrita por engano, as teclas "return" e "enter", para você confirmar a palavra que será enviada, e a tecla "escape" para finalizar o jogo.<br>
 
 <h1 align="center">Funcionamento do código</h1>
-O Jogo foi desenvolvido com o unity, utilizando de scripts em c#, e aproveitando de ferramentas disponibilizadas do unity, principalmente para desenhar e pintar a tela, o programa dos botões, além do fato que toda a lista de palavras possiveis está declarada como o a lista " Word List".
-o jogo tem dois scripts sendo o principal deles o "Manager.cs", que possui as funções: para escrever a palavra (SetLetter), pedir dica (Dica),"caminhar" pela palavra com as setas(são duas funções dentro de update), de poder escrever as letras pelo teclado (basicamente o Update inteiro), para confirmar a palavra e analizar a palavra enviada (Enter), para apagar uma Letra(Backspace).
+O Jogo foi desenvolvido com o unity, utilizando de scripts em c#, e aproveitando de ferramentas disponibilizadas do unity, principalmente para desenhar e pintar a tela, o programa dos botões, além do fato que toda a lista de palavras possiveis está declarada como o a lista " Word List".<br>
+O jogo tem dois scripts sendo o principal deles o "Manager.cs", que possui as funções: para escrever a palavra (SetLetter), pedir dica (Dica),"caminhar" pela palavra com as setas(são duas funções dentro de update), de poder escrever as letras pelo teclado (basicamente o Update inteiro), para confirmar a palavra e analizar a palavra enviada (Enter), para apagar uma Letra(Backspace).<br>
 E o "KeyButtons.cs", que é bem simples e só serve para pintar as letras já pressionadas de acordo com o jogo, para facilitar na visualização do problema.
-No "Manager.cs", também possuem duas lista a "WordList" e a "categoria", ambas tem o mesmo tamanho, ao jogo começar um número aleatório entre 0 e o ultimo elemento da lista é escolhido e chamado de Index, em sequencia o Index é usado para pegar a palavra e sua respectiva categoria, por exemplo WordList[Index]="GOHAN" , categoria[Index]="Dragon Ball", e isso da o inicio ao jogo.
-já o sistema para ler a palavra digitada é simples, a palavra escolhida no caso "GOHAN", é transformada em um array de char de tamanho =5, aonde array[0]='G',array[1]='O',array[2]='H',array[3]='A',array[4]='N', e um novo array, que chamaremos de "array2" é criado contendo a sua palavra digitada, ao apertar Enter o jogo verifica se todos os espaços do array2 estão preenchidos, senão nada acontece, caso todos os espaços do array2 estejam preenchidos, ele compara os dois arrays de acordo com seus índices, por exemplo: Você escreveu 'GOANL".
-ele primeiramente verifica quais palavras você acertou, então: array[0]==array2[0], se verdade pinta azul, depois ele verifica se existe na palavra, mas em outra posição, se verdade pinta de amarelo, caso nenhum dos casos pinta de preto.
-Se todos estirem corretos o jogo acaba.
-Os Scripts usados descritos acima podem ser encontrado na aba Codes deste repositório do github.
+No "Manager.cs", também possuem duas lista a "WordList" e a "categoria", ambas tem o mesmo tamanho, ao jogo começar um número aleatório entre 0 e o ultimo elemento da lista é escolhido e chamado de Index, em sequencia o Index é usado para pegar a palavra e sua respectiva categoria, por exemplo WordList[Index]="GOHAN" , categoria[Index]="Dragon Ball", e isso da o inicio ao jogo.<br>
+já o sistema para ler a palavra digitada é simples, a palavra escolhida no caso "GOHAN", é transformada em um array de char de tamanho =5, aonde array[0]='G',array[1]='O',array[2]='H',array[3]='A',array[4]='N', e um novo array, que chamaremos de "array2" é criado contendo a sua palavra digitada, ao apertar Enter o jogo verifica se todos os espaços do array2 estão preenchidos, senão nada acontece, caso todos os espaços do array2 estejam preenchidos, ele compara os dois arrays de acordo com seus índices, por exemplo: Você escreveu 'GOANL".<br>
+ele primeiramente verifica quais palavras você acertou, então: array[0]==array2[0], se verdade pinta azul, depois ele verifica se existe na palavra, mas em outra posição, se verdade pinta de amarelo, caso nenhum dos casos pinta de preto.<br>
+Se todos estirem corretos o jogo acaba.<br>
+Os Scripts usados descritos acima podem ser encontrado na aba Codes deste repositório do github.<br>
 
 <h1 align="center"> Demonstração do Jogo </h1>
 <h1 align="center"> Interface Inicial </h1>
