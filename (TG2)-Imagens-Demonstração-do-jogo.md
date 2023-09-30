@@ -50,10 +50,12 @@ Aqui escrevemos a letra desejada na segunda posição e avançamos um espaço us
 ![animely4](https://github.com/duduveit/Animely/assets/83624858/d65de6b5-aba8-451d-a2cd-367ccbccfd90)
 
 <h1 align="center">Tentar Adivinhar a Palavra</h1>
+Aqui escrevemos um nome aleatório, no caso "LUCAS", o que demonstrou q tem um 'U' na palavra, mas não se encontra nesta posição, já o resto das letras não tem na palavra.
 
 ![animely5](https://github.com/duduveit/Animely/assets/83624858/635a5087-4e36-4354-864b-e7b502a3d699)
 
 <h1 align="center">Pedir Dica</h1>
+Após mais uma tentativa para acertar o lugar da letra 'U', resolvemos pedir uma dica, clicando no botão dica, o que revelou que a segunda letra é 'O'.
 
 ![animely6](https://github.com/duduveit/Animely/assets/83624858/3305648d-b80a-4ef5-a540-371fe990c7c5)
 
