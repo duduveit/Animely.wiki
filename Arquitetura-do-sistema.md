@@ -1,3 +1,1 @@
-**Arquitetura de software do projeto:** Arquitetura em três camadas MVC 
-
 Foi escolhida para a implementação do projeto a arquitetura em três camadas MVC (Model-view-controller). Durante a execução, o jogador usa a controladora para inserir as letras e formar as palavras, em seguida, os dados de entrada são processados pelo modelo e atualizados, por fim, são mostrados como saída para o jogador pela camada de visão. O processo fica nesse ciclo até o fim do jogo e recomeça assim que o jogador desejar jogar novamente.
