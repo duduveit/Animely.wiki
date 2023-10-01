@@ -58,6 +58,56 @@ Pressionada uma vez a seta esquerda para inserir a letra na segunda posição.
 ![image](https://github.com/duduveit/Animely/assets/83614505/116ebbf0-f686-48bd-80c9-232d56d1e1af)
 ***
 
+<h2 align="center"> Escrever letra em espaço escolhido </h2>
+
+Escrita a letra "D" na segunda posição e avançado um espaço usando a seta direita.
+
+![image](https://github.com/duduveit/Animely/assets/83614505/3bae3a65-d094-4b20-bc46-bf124bac0c2a)
+***
+
+<h2 align="center"> Tentar adivinhar palavra  </h2>
+
+Escrito o nome "LUCAS", nota-se que há a letra "U" na palavra, mas ela não se encontra nessa posição, já o resto das letras não fazem parte da palavra.
+
+![image](https://github.com/duduveit/Animely/assets/83614505/45770347-6fb8-48a2-a6f8-714365453646)
+***
+
+<h2 align="center"> Pedir dica </h2>
+
+Pressionado o botão de dica, ele revela que a segunda letra é "O", a dica só pode ser usada uma vez por jogo.
+
+![image](https://github.com/duduveit/Animely/assets/83614505/3fe1bdee-83a0-45d2-ab58-8f2da43a4982)
+***
+
+<h2 align="center"> Acertar palavra  </h2>
+
+Após mais duas tentativas, a palavra foi descoberta, dessa forma, o jogo foi ganho. É possível sair do jogo utilizando a tecla ESC.
+
+![image](https://github.com/duduveit/Animely/assets/83614505/104ac00d-413a-431b-a493-f595ee6f88d8)
+***
+
+<h2 align="center"> Perder jogo </h2>
+
+Quando as tentativas se esgotam sem que a palavra tenha sido descoberta, o jogo é perdido. É possível sair do jogo utilizando a tecla ESC.
+
+![image](https://github.com/duduveit/Animely/assets/83614505/50ed16e7-a54a-4a90-91fb-e36e047be383)
+***
+
+<h2 align="center"> Escrevendo palavra </h2>
+
+É escrita uma palavra qualquer.
+
+![image](https://github.com/duduveit/Animely/assets/83614505/5867a1c1-0290-4301-b8a1-e805d9a0cbaa)
+***
+
+<h2 align="center"> BACKSPACE </h2>
+
+Ao pressionar a tecla BACKSPACE, a letra do espaço anterior ao selecionado é deletada, retornando uma posição.
+
+![image](https://github.com/duduveit/Animely/assets/83614505/54c49d08-00f6-47f6-bf95-8fa9645fbef0)
+***
+
+
 
 
 
