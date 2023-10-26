@@ -43,7 +43,7 @@ O jogo possui três scripts, o "KeyButtons.cs", que serve apenas para imprimir a
 
 <h1 align="center"> Detectar palavra escolhida </h1>
 
-
+Como citado anteriormente em "Manager.cs", o jogo possui WordList que atualmente tem 
 ***
 
 <h1 align="center"> Digitar palavra </h1>
