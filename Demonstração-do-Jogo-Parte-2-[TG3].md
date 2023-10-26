@@ -103,15 +103,23 @@ A função Reiniciar, foi feita para você poder jogar o Jogo multiplas vezes, e
 
 ![animely13](https://github.com/duduveit/Animely/assets/83624858/37101d1e-928c-42f2-8b79-b8064f9b82c0)
 
+<h1 align="center"> Terceira rodada</h1>
 
 ![animely14](https://github.com/duduveit/Animely/assets/83624858/4853922e-37ff-42e4-a335-c817f19be3d7)
 
+<h1 align="center"> Terceira rodada + falhar no jogo</h1>
 
 ![animely16](https://github.com/duduveit/Animely/assets/83624858/0abe941f-d211-43a3-8366-2cd9d30d904a)
 
+<h1 align="center"> Quarta rodada + função selecionar aonde deve escrever </h1>
+
 ![animely17](https://github.com/duduveit/Animely/assets/83624858/268b4a0a-488c-4869-a00c-2e17e841b499)
 
+<h1 align="center"> Quarta Rodada + Apagar o espaço selecionado </h1>
+
 ![animely18](https://github.com/duduveit/Animely/assets/83624858/a3f11c8d-6294-46fd-acc0-3c29e12b72ff)
+
+<h1 align="center"> Quarta rodada + acerto</h1>
 
 ![animely19](https://github.com/duduveit/Animely/assets/83624858/8bce6286-143b-4e25-98f6-c75401e351c8)
 
