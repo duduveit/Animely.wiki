@@ -35,12 +35,15 @@ O jogador possui 6 tentativas para acertar esse nome, podendo digitar qualquer p
 
 <h1 align="center"> Funcionamento do código </h1>
 
-<h1 align="center"> Introdução </h1>
+<h1 align="center"> Introdução + Encontrar Palavra </h1>
 
 O jogo foi desenvolvido utilizando a plataforma Unity, com scripts C# e se aproveitando das ferramentas disponibilizadas pela própria plataforma para desenhar os botões e imprimi-los na tela.
-
 ***
-<h1 align="center"> Encontrar Palavra </h1>
+
+O jogo possui três scripts, o "KeyButtons.cs", que serve apenas para imprimir as letras já pressionadas e o "Manager.cs", este possui as funções para escrever a palavra (SetLetter), pedir uma dica (Dica), para "caminhar" pela palavra com as setas, escrever as letras pelo teclado (Update), para confirmar e analisar a palavra enviada (Enter), para apagar uma letra (Backspace) e para dar o pop-ups do tutorial, créditos e mostrar resultados , e por fim o "Estatisticas.cs", que serve como reservatório das vezes que você ganhou ou perdeu no jogo, e quantas tentativas você demorou para atingir. Ademais, esse script também possui duas listas, a "WordList" e a "Categoria", ambas têm o mesmo tamanho. Ao iniciar o jogo, um número aleatório entre 0 e o último elemento da lista é escolhido e chamado de Index, este será usado para escolher a palavra secreta e sua respectiva categoria, por exemplo, WordList[Index] = "GOHAN", categoria[Index] = "Dragon Ball".
+***
+
+
 
 <h1 align="center"> Detectar palavra escolhida </h1>
 
