@@ -1,8 +1,8 @@
 <h1 align="center"> Regras do Jogo </h1>
 
-O Jogo "Animely" se assemelha a um jogo da forca, ao iniciar o jogo, será escolhido aleatoriamente o nome de um personagem, todos os nomes possuem 5 letras, também será mostrado na tela o nome do anime do qual o personagem faz parte. 
+O Jogo "Animely" se assemelha a um jogo da forca, ao iniciar o jogo, será escolhido aleatoriamente o nome de um personagem, todos os nomes de 3 a 8 letras, também será mostrado na tela o nome do anime do qual o personagem faz parte. 
 
-O jogador possui 6 tentativas para acertar esse nome, podendo digitar qualquer palavra com 5 letras para tal, mesmo que erre a palavra o jogo mostrará quais letras fazem parte ou não da palavra baseado no seguinte conjunto de cores:
+O jogador possui 6 tentativas para acertar esse nome, podendo digitar qualquer palavra com  3 a 8 letras para tal, mesmo que erre a palavra o jogo mostrará quais letras fazem parte ou não da palavra baseado no seguinte conjunto de cores:
 
 * Verde, caso a letra esteja na posição correta.
 
@@ -24,6 +24,10 @@ O jogador possui 6 tentativas para acertar esse nome, podendo digitar qualquer p
 * A tecla ENTER para confirmar a palavra que será enviada.
 
 * A tecla ESC para finalizar o jogo.
+
+* O jogador pode clicar em "creditos" ou em "tutorial", utilizando o mouse, para receber informações dos criadores e de como jogar, respectivamente.
+
+* Após um jogo acabar o jogador pode clicar em "reiniciar", utilizando o mouse, para iniciar uma nova rodada.
 ***
 
 <h1 align="center"> Funcionamento do código </h1>
