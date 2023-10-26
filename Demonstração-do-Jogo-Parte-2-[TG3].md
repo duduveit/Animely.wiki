@@ -13,6 +13,9 @@ O jogador possui 6 tentativas para acertar esse nome, podendo digitar qualquer p
 
 <h1 align="center"> Controles </h1>
 
+![animely1](https://github.com/duduveit/Animely/assets/83624858/98ff3457-3a39-4e56-86c1-083e17281ed9)
+
+
 * Para digitar as letras, o jogador pode clicar com o mouse na tela ou pode pressionar as teclas correspondentes no teclado.
 
 * Para pedir uma dica, o jogador deve clicar no botão de "DICA" na tela, utilizando o mouse.
@@ -47,5 +50,42 @@ A função Reiniciar, foi feita para você poder jogar o Jogo multiplas vezes, e
 
 <h1 align="center"> Demonstração do jogo </h1>
 
+![animely5](https://github.com/duduveit/Animely/assets/83624858/8b605215-0562-4146-8611-91c509ba7fa1)
 
+![animely4](https://github.com/duduveit/Animely/assets/83624858/752ecc72-35a8-4ccb-a16d-d3c3f93a30d9)
+
+![animely1](https://github.com/duduveit/Animely/assets/83624858/cfa10a5a-c45e-4f8c-818f-4f968141f425)
+
+![animely2](https://github.com/duduveit/Animely/assets/83624858/ca4603be-979c-4362-8fc6-94347afab068)
+
+![Animely3](https://github.com/duduveit/Animely/assets/83624858/8637a150-24fd-498a-a787-3838692758aa)
+
+![animely6](https://github.com/duduveit/Animely/assets/83624858/a7379250-0cfa-4fe5-93f7-835d750b49f3)
+
+![animely7](https://github.com/duduveit/Animely/assets/83624858/86402a5c-2ea2-4469-82a4-d036a96faecd)
+
+![animely8](https://github.com/duduveit/Animely/assets/83624858/b79cdfa9-feb8-453c-9703-30e499441f51)
+
+![animely9](https://github.com/duduveit/Animely/assets/83624858/75dbe5e7-d431-44be-b8bc-f2b1526a012a)
+
+![animely10](https://github.com/duduveit/Animely/assets/83624858/7d6234bf-2eed-400f-900f-0fa46cb76e82)
+
+![animely11](https://github.com/duduveit/Animely/assets/83624858/0152057a-0b69-4d1a-a2c5-2249cfe405ed)
+
+![animely12](https://github.com/duduveit/Animely/assets/83624858/3d484b87-5457-42cd-81b4-5416451ecd17)
+
+![animely13](https://github.com/duduveit/Animely/assets/83624858/37101d1e-928c-42f2-8b79-b8064f9b82c0)
+
+
+![animely14](https://github.com/duduveit/Animely/assets/83624858/4853922e-37ff-42e4-a335-c817f19be3d7)
+
+![animely15](https://github.com/duduveit/Animely/assets/83624858/41b55d12-e8b1-4750-90bf-ffbde7658df6)
+
+![animely16](https://github.com/duduveit/Animely/assets/83624858/0abe941f-d211-43a3-8366-2cd9d30d904a)
+
+![animely17](https://github.com/duduveit/Animely/assets/83624858/268b4a0a-488c-4869-a00c-2e17e841b499)
+
+![animely18](https://github.com/duduveit/Animely/assets/83624858/a3f11c8d-6294-46fd-acc0-3c29e12b72ff)
+
+![animely19](https://github.com/duduveit/Animely/assets/83624858/8bce6286-143b-4e25-98f6-c75401e351c8)
 
