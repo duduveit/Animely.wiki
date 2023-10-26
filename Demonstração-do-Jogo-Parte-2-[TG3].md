@@ -74,32 +74,32 @@ A função Reiniciar, foi feita para você poder jogar o Jogo multiplas vezes, e
 
 ![animely2](https://github.com/duduveit/Animely/assets/83624858/ca4603be-979c-4362-8fc6-94347afab068)
 
-h1 align="center"> Escrever palavra </h1>
+<h1 align="center"> Escrever palavra </h1>
 
 ![animely6](https://github.com/duduveit/Animely/assets/83624858/a7379250-0cfa-4fe5-93f7-835d750b49f3)
 
-h1 align="center"> Dica aleatória </h1>
+<h1 align="center"> Dica aleatória </h1>
 
 ![animely7](https://github.com/duduveit/Animely/assets/83624858/86402a5c-2ea2-4469-82a4-d036a96faecd)
 
-h1 align="center"> Enter</h1>
+<h1 align="center"> Enter</h1>
 
 ![animely8](https://github.com/duduveit/Animely/assets/83624858/b79cdfa9-feb8-453c-9703-30e499441f51)
 
-h1 align="center"> Acertar palavra + mostrar estatísticas </h1>
+<h1 align="center"> Acertar palavra + mostrar estatísticas </h1>
 
 ![animely9](https://github.com/duduveit/Animely/assets/83624858/75dbe5e7-d431-44be-b8bc-f2b1526a012a)
 
 
-h1 align="center"> Segunda Rodada após reiniciar </h1>
+<h1 align="center"> Segunda Rodada após reiniciar </h1>
 
 ![animely11](https://github.com/duduveit/Animely/assets/83624858/0152057a-0b69-4d1a-a2c5-2249cfe405ed)
 
-h1 align="center"> Dica especifica </h1>
+<h1 align="center"> Dica especifica </h1>
 
 ![animely12](https://github.com/duduveit/Animely/assets/83624858/3d484b87-5457-42cd-81b4-5416451ecd17)
 
-h1 align="center"> Acerto segunda rodada </h1>
+<h1 align="center"> Acerto segunda rodada </h1>
 
 ![animely13](https://github.com/duduveit/Animely/assets/83624858/37101d1e-928c-42f2-8b79-b8064f9b82c0)
 
