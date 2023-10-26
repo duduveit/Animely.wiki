@@ -37,6 +37,9 @@ O jogador possui 6 tentativas para acertar esse nome, podendo digitar qualquer p
 
 <h1 align="center"> Introdução </h1>
 
+O jogo foi desenvolvido utilizando a plataforma Unity, com scripts C# e se aproveitando das ferramentas disponibilizadas pela própria plataforma para desenhar os botões e imprimi-los na tela.
+
+***
 <h1 align="center"> Encontrar Palavra </h1>
 
 <h1 align="center"> Detectar palavra escolhida </h1>
