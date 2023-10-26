@@ -13,8 +13,6 @@ O jogador possui 6 tentativas para acertar esse nome, podendo digitar qualquer p
 
 <h1 align="center"> Controles </h1>
 
-![animely1](https://github.com/duduveit/Animely/assets/83624858/98ff3457-3a39-4e56-86c1-083e17281ed9)
-
 
 * Para digitar as letras, o jogador pode clicar com o mouse na tela ou pode pressionar as teclas correspondentes no teclado.
 
