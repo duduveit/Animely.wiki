@@ -106,7 +106,6 @@ A função Reiniciar, foi feita para você poder jogar o Jogo multiplas vezes, e
 
 ![animely14](https://github.com/duduveit/Animely/assets/83624858/4853922e-37ff-42e4-a335-c817f19be3d7)
 
-![animely15](https://github.com/duduveit/Animely/assets/83624858/41b55d12-e8b1-4750-90bf-ffbde7658df6)
 
 ![animely16](https://github.com/duduveit/Animely/assets/83624858/0abe941f-d211-43a3-8366-2cd9d30d904a)
 
