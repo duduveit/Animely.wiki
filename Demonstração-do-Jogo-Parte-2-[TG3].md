@@ -13,7 +13,6 @@ O jogador possui 6 tentativas para acertar esse nome, podendo digitar qualquer p
 
 <h1 align="center"> Controles </h1>
 
-
 * Para digitar as letras, o jogador pode clicar com o mouse na tela ou pode pressionar as teclas correspondentes no teclado.
 
 * Para pedir uma dica, o jogador deve clicar no botão de "DICA" na tela, utilizando o mouse.
@@ -78,8 +77,14 @@ A função Dica é ativada no "Manager.cs", quando o botão dela é clicado na t
 Basicamente o funcionamento da dica é simples, ela escolhe uma posição aleatória, dentro das disponíveis, escreve a letra correta e pinta de verde. 
 
 Se Unavailable for ativado, indica que a Dica foi usada como é apenas uma dica por jogo, ao clicar no botão de Dica pela segunda vez nada acontece.
+***
 
 <h1 align="center"> Pop-ups </h1>
+
+Os Pop-ups dos créditos e do tutorial são duas imagens na tela, na qual geralmente ficam inativas, essas imagens são procuradas no inicio do código, e são inativados usando a função do unity Objeto.SetActive(false),basicamente fazendo como se o objeto em questão não existisse, essas Imagens estão por cima do jogo, assim quando um pop-up aparece é impossível jogar o jogo, é impossível ambos os pop-ups estarem presentes na tela ao mesmo tempo, se um for ativo o outro automaticamente fica inativo.
+
+Eles alteram os estados de Inativos e Ativados, a partir de dois botões no canto superior direito, no qual estão escritos "TUTORIAL" e "CREDITO", ao apertar um destes botões com o mouse, ele primeiro desativo o outro Pop-up, e na sequencia ativa o seu, para remover na tela basta clicar no mesmo botão novamente, se feito isso, voltará para a tela normal do jogo.
+***
 
 <h1 align="center"> Estatísticas </h1>
 
