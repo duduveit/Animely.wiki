@@ -73,7 +73,7 @@ O Enter também identifica se você acertou todas as letras ou se você não pos
 
 <h1 align="center"> Dica </h1>
 
-A Dica escolhe uma letra aleatória dentro as letras não descobertas e insere na sua tentativa atual, e adiciona uma variável chamada Unavailable, basicamente o Unavailable, é um espaço que LetterIndex em nenhum dos casos pode acessar, para evitar de você acidentalmente apagar sua dica ou escrever por cima.
+A função Dica é ativada no "Manager.cs", quando o botão dela é clicado na tela com mouse. A Dica escolhe uma letra aleatória dentro as letras não descobertas e insere na sua tentativa atual, e adiciona uma variável chamada Unavailable, basicamente o Unavailable, é um espaço que LetterIndex em nenhum dos casos pode acessar, para evitar de você acidentalmente apagar sua dica ou escrever por cima.
 
 Basicamente o funcionamento da dica é simples, ela escolhe uma posição aleatória, dentro das disponíveis, escreve a letra correta e pinta de verde. 
 
