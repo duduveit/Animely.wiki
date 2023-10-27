@@ -100,46 +100,82 @@ A função Reiniciar, foi feita para você poder jogar o Jogo múltiplas vezes, 
 
 <h1 align="center"> Ao iniciar o jogo</h1>
 
+Ao iniciar um jogo, a aplicação da load na cena "Teste" e em todos os seus elementos.
+***
+
 ![animely1](https://github.com/duduveit/Animely/assets/83624858/2b192ffd-e434-4bbf-a864-bb0eb7ed9ee7)
 
 <h1 align="center"> Tela de créditos</h1>
+
+Ao clicar no botão "CREDITOS", a imagem dos créditos, que ao iniciar o código é fica desativado, é ativado.
+***
 
 ![animely5](https://github.com/duduveit/Animely/assets/83624858/8b605215-0562-4146-8611-91c509ba7fa1)
 
 <h1 align="center"> Tela de tutorial</h1>
 
+Ao clicar no botão "TUTORIAL", a imagem dos tutorial, que ao iniciar o código é fica desativado, é ativado.
+E neste caso, como o Pop-up créditos estava ativo, ele é desativado.
+***
+
 ![animely4](https://github.com/duduveit/Animely/assets/83624858/752ecc72-35a8-4ccb-a16d-d3c3f93a30d9)
 
 <h1 align="center"> Fechar telas de pop-up</h1>
 
+Ao clicar novamente em "TUTORIAL", a janela do Tutorial é desativada. 
+***
+
 ![animely1](https://github.com/duduveit/Animely/assets/83624858/cfa10a5a-c45e-4f8c-818f-4f968141f425)
 
-<h1 align="center"> Mexer para a Esquerda </h1>
+<h1 align="center"> Mexer para a direita </h1>
 
+Ao apertar a tecla "Seta para direita", ativa um if em Update, que incrementa o índice em 1, neste caso foi apertado duas vezes, terminando na 3 posição, ou seja o índice atual é igual a 2.
+*** 
 ![Animely3](https://github.com/duduveit/Animely/assets/83624858/8637a150-24fd-498a-a787-3838692758aa)
 
-<h1 align="center"> Mexer para a direita </h1>
+<h1 align="center"> Mexer para a esquerda </h1>
+
+Ao apertar a tecla "Seta para esquerda", ativa um if em Update, que decrementa o índice em 1, neste caso foi apertado uma vez, terminando na 2 posição, ou seja o índice atual é igual a 1.
+***
 
 ![animely2](https://github.com/duduveit/Animely/assets/83624858/ca4603be-979c-4362-8fc6-94347afab068)
 
 <h1 align="center"> Escrever palavra </h1>
 
+Ao apertar uma letra no teclado, a função SetLetter(), é ativada, escrevendo a letra do digitada no seu índice atual e incrementa o índice em 1.
+***
+
 ![animely6](https://github.com/duduveit/Animely/assets/83624858/a7379250-0cfa-4fe5-93f7-835d750b49f3)
 
 <h1 align="center"> Dica aleatória </h1>
+
+Ao clicar no botão de DICA, uma letra aleatória é escrita no vetor, essa letra é pintada de verde.
+Neste caso é completamente aleatória já que nenhuma letra foi descoberta.
+***
 
 ![animely7](https://github.com/duduveit/Animely/assets/83624858/86402a5c-2ea2-4469-82a4-d036a96faecd)
 
 <h1 align="center"> Enter</h1>
 
+Ao apertar a tecla Enter, a função Enter é ativada que compara o array digitado, pelo array da palavra escolhida.
+Além de pintar as teclas e verifica se você acertou ou não a palavra.
+***
+
 ![animely8](https://github.com/duduveit/Animely/assets/83624858/b79cdfa9-feb8-453c-9703-30e499441f51)
 
 <h1 align="center"> Acertar palavra + mostrar estatísticas </h1>
 
+Ao apertar Enter, e acertar a palavra a função enter, indica que o jogo acabou e incrementa os resultado, nas respectivas variáveis, em "Estatiscas.cs", se o jogo foi uma vitória, aumenta a quantidade de jogos jogados, acertos e sequencia de vitorias em 1, e soma 1 em um vetor com 7 elementos (adicionar um elemento no 0, dava overflow),aonde 6 destes elementos são uma representação da tentativas. Se você não possui mais tentativas você perdeu no jogo, assim Jogos jogados aumenta em 1, acertos fica igual, e a sequencia de vitorias vira 0.
+
+Após os resultados serem atualizados em Estatísticas, a imagem do pop-up "Estatisticas", é ativado pelo "Manager.cs", junto com a ativação dos Resultados, através da função MonstrarResultados(), e o botão reiniciar para iniciar um novo jogo é habilitado.
+***
+
 ![animely9](https://github.com/duduveit/Animely/assets/83624858/75dbe5e7-d431-44be-b8bc-f2b1526a012a)
 
-
 <h1 align="center"> Segunda Rodada após reiniciar </h1>
+
+Após apertar em REINICIAR, 
+***
 
 ![animely11](https://github.com/duduveit/Animely/assets/83624858/0152057a-0b69-4d1a-a2c5-2249cfe405ed)
 
