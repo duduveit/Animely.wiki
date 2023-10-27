@@ -174,36 +174,58 @@ Após os resultados serem atualizados em Estatísticas, a imagem do pop-up "Esta
 
 <h1 align="center"> Segunda Rodada após reiniciar </h1>
 
-Após apertar em REINICIAR, a cena "Teste", reinciando a maioria das variáveis e funções do código exceto as de Estatísticas. 
+Após apertar em REINICIAR, a cena "Teste", reiniciando a maioria das variáveis e funções do código exceto as de Estatísticas, permitindo você jogar novamente.
 ***
 
 ![animely11](https://github.com/duduveit/Animely/assets/83624858/0152057a-0b69-4d1a-a2c5-2249cfe405ed)
 
 <h1 align="center"> Dica especifica </h1>
 
+Já que só possui uma letra não descoberta, ao clicar em Dica apenas 1 letra pode ser ativada na dica, que no caso é a letra na terceira posição.
+***
+
 ![animely12](https://github.com/duduveit/Animely/assets/83624858/3d484b87-5457-42cd-81b4-5416451ecd17)
 
 <h1 align="center"> Acerto segunda rodada </h1>
+
+Após apertar enter e acertar a palavra, as estatísticas são atualizadas.
+Esse teste comprova que as estatísticas são salvas durante o Scene.Load("Teste")
+***
 
 ![animely13](https://github.com/duduveit/Animely/assets/83624858/37101d1e-928c-42f2-8b79-b8064f9b82c0)
 
 <h1 align="center"> Terceira rodada + errar palavra </h1>
 
+Ao errar a Palavra, as estatísticas são atualizadas, apesar de que neste caso é diferente, já o usuário perdeu essa rodada. 
+***
+
 ![animely14](https://github.com/duduveit/Animely/assets/83624858/4853922e-37ff-42e4-a335-c817f19be3d7)
 
 <h1 align="center"> Exemplo de errar palavra</h1>
+
+Essa tela demonstra como ficaria uma tela de erro (essa tela não é a mesma tela dos teste mostrado acima, já que essa imagem especifica foi perdida). 
+***
 
 ![animely5ds](https://github.com/duduveit/Animely/assets/83624858/494274d4-a1d8-4e2b-8661-60bf36215ae8)
 
 <h1 align="center"> Quarta rodada + função selecionar aonde deve escrever </h1>
 
+Ao andar para Direita ou Esquerda utilizando as setas, é possível escolher exatamente aonde você deseja escrever.
+***
+
 ![animely16](https://github.com/duduveit/Animely/assets/83624858/0abe941f-d211-43a3-8366-2cd9d30d904a)
 
 <h1 align="center"> Quarta Rodada + Apagar o espaço selecionado </h1>
 
+Assim como é possível você escrever em qualquer índice, você pode apagar em qualquer índice.
+***
+
 ![animely17](https://github.com/duduveit/Animely/assets/83624858/268b4a0a-488c-4869-a00c-2e17e841b499)
 
 <h1 align="center"> Quarta rodada + acerto</h1>
+
+Na Quarta rodada ocorreu um acerto, então a Win Streak Atual pode ser recomeçada.
+***
 
 ![animely19](https://github.com/duduveit/Animely/assets/83624858/8bce6286-143b-4e25-98f6-c75401e351c8)
 
