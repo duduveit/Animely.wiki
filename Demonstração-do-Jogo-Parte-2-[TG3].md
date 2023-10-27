@@ -88,7 +88,13 @@ Eles alteram os estados de Inativos e Ativados, a partir de dois botões no cant
 
 <h1 align="center"> Estatísticas </h1>
 
+Também foi possível criar uma função de estáticas, essa função permite mostrar o seu desempenho ao longo de multiplas vezes que você jogou o "animely", mostrando o quantos jogos você jogou , em "Games Played", quantidade de acertos em "acertos", e sua quantidade de acertos consecutivos em "Win Streak", além de mostrar quantas tentativas você demorou para acertar, caso você tenha acertado, todas as funções são possiveis graças ao no script que foi adicionado o "Estatiscas.cs", que possui algumas variáveis que são "public static", justamente as variáveis de Win Streak, Acertos, GamesPlayed e um array contendo em qual tentativa você acertou, essas variáveis são alteradas quando o jogo detecta que o jogo chegou ao fim, seja por que você não tem mais tentativas, ou seja por que você acertou a palavra, para detectar que o jogo acabou usamos em void Update() do "Estatisticas.cs" uma função para detectar e atualizar o estado de Jogo(o Update() é uma função embutida no unity que detecta os inputs e o estado atual do jogo por frame). Após detectar o fim do jogo, uma tela mostrando as estatísticas comentadas acima é exibido junto da palavra que foi selecionada.
+***
+
 <h1 align="center"> Inicio de um novo jogo </h1>
+
+A função Reiniciar, foi feita para você poder jogar o Jogo múltiplas vezes, ela é exibida como um botão que só é acessavel ao termino de um jogo. essa função reinicia a scene chamada "teste", apagando todas as alterações feitas anteriormente, com exceção das estáticas, que são variáveis do script "Estatisticas.cs". Assim basicamente fazendo o jogo recomeça, então o jogo escolhe uma nova palavra, seleciona quantas letras ele vai usar, devolve a sua dica. E o jogo recomeça.
+***
 
 <h1 align="center"> Demonstração do jogo </h1>
 
