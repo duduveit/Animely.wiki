@@ -43,22 +43,47 @@ O jogo possui três scripts, o "KeyButtons.cs", que serve apenas para imprimir a
 
 <h1 align="center"> Detectar palavra escolhida </h1>
 
-Como citado anteriormente em "Manager.cs", o jogo possui um array chamado WordList que atualmente tem 724 índices, indo de 0 até 723, c
+Como citado anteriormente em "Manager.cs", o jogo possui um array chamado WordList que atualmente tem 724 índices, indo de 0 até 723, o WordList possui nomes de personagens que variam de 3 a 8 letras, ao iniciar a cena "Teste", uma função aleatória escolhe um numero entre 0 e 723, e salva como "index", esse "index", vai ser usado para pegar um elemento especifico em WordList, e esse mesmo índice pega a sua categoria respectiva, categoria é um outro array que possui 724 elementos, esses elementos estão relacionados com a WordList, por exemplo se WordList[0]=GOKU, então categoria[0] vai ser igual dragonball, serie animada de que o goku faz parte. 
+Após ter determinada a palavra utilizando-se da WordList e descobrir a serie a partir do Categoria, um Texto chamado "DisplayText", é editado para ficar igual ao categoria[index] e aparece na tela, e depois o código analisa e descobre qual é o tamanho da palavra e salva como uma variável, e baseado nesta variável o código restringe quantas letras você vai ter acesso em relação ao tamanho da palavra, Por Exemplo: o jogo possui o máximo de 8 letras, se a palavra escolhida tiver 5 letras, então as 3 ultimas letras serão inutilizadas.
 ***
 
 <h1 align="center"> Digitar palavra </h1>
 
+As Tentativas estão organizadas em basicamente uma matriz de 8x6, aonde as colunas são as letras e são controladas pelo "LetterIndex", e as linhas são controladas pelo "WordIndex", ambos começam em 0, e conforme você escreve uma letra o LetterIndex aumenta, se você apagar uma letra o LetterIndex diminui, conforme você tenta acertar a palavra o WordIndex aumenta ate chegar em 6, se WordIndex chegar em 6 significa que você não possui mais tentativas.
+
+No "Manager.cs", tem um Update(), que detecta o estado atual do código por frame, diferentes das outras função que serão apenas chamadas quando requisitadas, o Update é chamado por frame, no Update, possui todas as interações com o teclado do jogo, bem como no Update, também possui a função que pinta de rosa a próxima letra a ser escrita no pelo usuário, Essa parte do Código pinta baseado em m[LetterIndex][WordIndex].
+
+No Update do "Manager.cs", possui os comandos de andar para direita e para esquerda utilizando as setinhas, fazendo isso você seleciona qual espaço você vai escrever, andar para direita acrescenta 1 no LetterIndex e ao se mexer para esquerda subtrai 1 do LetterIndex.
+
+Ao digitar uma letra no teclado ou clicar na tela com o botão referente ao teclado, a função "SetLetter" é chamada, essa função escreve no seu LetterIndex atual e letra digitada, o LetterIndex é acrescentado 1, a letra é digitada baseado em m[LetterIndex][WordIndex], se apertar BACKSPACE, o espaço atual é trocado da letra escrita na matriz para "", ou seja vazio, e o LetterIndex retrocede 1 casa.
+
+
 <h1 align="center"> Compara palavra escolhida com palavra digitada </h1>
 
-<h1 align="center"> Apagar </h1>
+Ao apertar enter, return ou clicar no botão Enter na tela com o mouse, a função Enter no "Manager.cs" é ativada, essa função primeiramente vai verificar se a palavra é valida, uma palavra é valida se ela possuir um número de letras igual do Word.lenght (tamanho da palavra escolhida), caso contrario não acontece nada.
+
+Caso a palavra seja valida, ele compara elemento por elemento do array[WordIndex], ou seja sua ultima palavra escrita, Por Exemplo: se array[0]="A", e ChosenWord[0]="A", significa que são iguais, e a letra é pintada de verde.
+
+Caso contrario ele faz outra varredura para ver se achar e Letra em qualquer lugar da ChosenWord, Por Exemplo: array[0]="A" , ChosenWord[4]="A", significa que existe a letra na palavra mas não esta no lugar certo, então a letra é pintada de amarelo.
+
+Se não, se encaixar nem no primeiro caso ou no segundo,a letra não existe na palavra, e é pintada de preto.
+
+O Enter também identifica se você acertou todas as letras ou se você não possui mais chances, finalizando o jogo, e propositalmente interrompendo a maioria das ações.
+***
 
 <h1 align="center"> Dica </h1>
 
+A Dica escolhe uma letra aleatória dentro as letras não descobertas e insere na sua tentativa atual, e adiciona uma variável chamada Unavailable, basicamente o Unavailable, é um espaço que LetterIndex em nenhum dos casos pode acessar, para evitar de você acidentalmente apagar sua dica ou escrever por cima.
+
+Basicamente o funcionamento da dica é simples, ela escolhe uma posição aleatória, dentro das disponíveis, escreve a letra correta e pinta de verde. 
+
+Se Unavailable for ativado, indica que a Dica foi usada como é apenas uma dica por jogo, ao clicar no botão de Dica pela segunda vez nada acontece.
+
 <h1 align="center"> Pop-ups </h1>
 
-<h1 align="center"> Estatisticas </h1>
+<h1 align="center"> Estatísticas </h1>
 
-<h1 align="center"> Finalização do jogo e inicio de um novo jogo </h1>
+<h1 align="center"> Inicio de um novo jogo </h1>
 
 <h1 align="center"> Demonstração do jogo </h1>
 
