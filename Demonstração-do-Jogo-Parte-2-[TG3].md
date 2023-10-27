@@ -151,7 +151,7 @@ Eles alteram os estados de Inativos e Ativados, a partir de dois botões no cant
 
 <h1 align="center"> Exemplo de errar palavra</h1>
 
-![Capturar](https://github.com/duduveit/Animely/assets/83624858/5b98d28a-8ae6-4976-a350-4118f6453c0f)
+![animely5ds](https://github.com/duduveit/Animely/assets/83624858/494274d4-a1d8-4e2b-8661-60bf36215ae8)
 
 <h1 align="center"> Quarta rodada + função selecionar aonde deve escrever </h1>
 
