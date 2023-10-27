@@ -174,7 +174,7 @@ Após os resultados serem atualizados em Estatísticas, a imagem do pop-up "Esta
 
 <h1 align="center"> Segunda Rodada após reiniciar </h1>
 
-Após apertar em REINICIAR, 
+Após apertar em REINICIAR, a cena "Teste", reinciando a maioria das variáveis e funções do código exceto as de Estatísticas. 
 ***
 
 ![animely11](https://github.com/duduveit/Animely/assets/83624858/0152057a-0b69-4d1a-a2c5-2249cfe405ed)
