@@ -19,15 +19,15 @@ O jogador possui 6 tentativas para acertar esse nome, podendo digitar qualquer p
 
 * O jogador pode escolher a posição da letra que será inserida na palavra utilizando as setas esquerda e direita do teclado.
 
+* O jogador pode clicar em "créditos" ou em "tutorial", utilizando o mouse, para receber informações dos criadores e de como jogar, respectivamente.
+
+* Após um jogo acabar o jogador pode clicar em "reiniciar", utilizando o mouse, para iniciar uma nova rodada.
+
 * A tecla BACKSPACE para apagar uma letra.
 
 * A tecla ENTER para confirmar a palavra que será enviada.
 
 * A tecla ESC para finalizar o jogo.
-
-* O jogador pode clicar em "creditos" ou em "tutorial", utilizando o mouse, para receber informações dos criadores e de como jogar, respectivamente.
-
-* Após um jogo acabar o jogador pode clicar em "reiniciar", utilizando o mouse, para iniciar uma nova rodada.
 ***
 
 <h1 align="center"> Funcionamento do código </h1>
