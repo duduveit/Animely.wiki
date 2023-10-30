@@ -37,7 +37,6 @@ O jogador possui 6 tentativas para acertar esse nome, podendo digitar qualquer p
 O jogo foi desenvolvido utilizando a plataforma Unity, com scripts C# e se aproveitando das ferramentas disponibilizadas pela própria plataforma para desenhar os botões e imprimi-los na tela.
 
 O jogo possui três scripts, o "KeyButtons.cs", que serve apenas para imprimir as letras já pressionadas, o "Manager.cs", que possui as funções para escrever a palavra (SetLetter), pedir uma dica (Dica), para "caminhar" pela palavra com as setas, escrever as letras pelo teclado (Update), para confirmar e analisar a palavra enviada (Enter), para apagar uma letra (Backspace) e para exibir as telas de tutorial, créditos e mostrar os resultados, por fim o "Estatisticas.cs", que mantém registro das vitórias e derrotas no jogo e quantas tentativas foram necessárias para ganhar. 
-
 ***
 
 <h2 align="center"> Escolher palavra </h2>
@@ -87,80 +86,114 @@ A função reiniciar( ) permite jogar o jogo múltiplas vezes, ela é exibida co
 
 <h2 align="center"> Tela inicial </h2>
 
-Texto
+Exemplo da tela inicial do jogo com o nome do anime escrito no topo da tela. O quadrado cor-de-rosa indica a posição da próxima letra a ser inserida.
+
+![image](https://github.com/duduveit/Animely/assets/83614505/24183479-0547-4a7e-aaec-7d9ff6fc8e65)
 ***
 
-<h2 align="center"> Sample2 </h2>
+<h2 align="center"> Tela de créditos </h2>
 
-Texto
+Ao clicar no botão "CREDITOS", a imagem dos créditos é exibida, sumindo ao clicar no botão novamente.
+
+![image](https://github.com/duduveit/Animely/assets/83614505/131a7d43-57f3-4e4b-b718-d57ccec449b8)
 ***
 
-<h2 align="center"> Sample3 </h2>
+<h2 align="center"> Tela de tutorial </h2>
 
-Texto
+Ao clicar no botão "TUTORIAL", a imagem do tutorial é exibida, sumindo ao clicar no botão novamente.
+
+![image](https://github.com/duduveit/Animely/assets/83614505/eccd5702-3f1d-421b-b59f-22692b18ec6e)
 ***
 
-<h2 align="center"> Sample4 </h2>
+<h2 align="center"> Mexer seta para direita </h2>
 
-Texto
+Pressionada duas vezes a seta direita para inserir a letra na terceira posição.
+
+![image](https://github.com/duduveit/Animely/assets/83614505/db96b861-96e3-4cc9-bd0b-da228bd416bd)
 ***
 
-<h2 align="center"> Sample5 </h2>
+<h2 align="center"> Mexer seta para esquerda </h2>
 
-Texto
+Pressionada uma vez a seta esquerda para inserir a letra na segunda posição.
+
+![image](https://github.com/duduveit/Animely/assets/83614505/4ae141ab-8885-4a16-9a2b-01b4e7e4dc6f)
 ***
 
-<h2 align="center"> Sample6 </h2>
+<h2 align="center"> Escrever palavra </h2>
 
-Texto
+Escrita a palavra "ERWIN" no campo.
+
+![image](https://github.com/duduveit/Animely/assets/83614505/55701b2e-9ff0-46d5-8585-c30b20c7695a)
 ***
 
-<h2 align="center"> Sample7 </h2>
+<h2 align="center"> Dica aleatória </h2>
 
-Texto
+Pressionado o botão Dica, uma letra correta é revelada, é mostrado que a primeira letra é "A", a dica só pode ser usada uma vez por jogo.
+
+![image](https://github.com/duduveit/Animely/assets/83614505/ab5fe098-3d7d-4dd9-a935-a9a9d486d39d)
 ***
 
-<h2 align="center"> Sample8 </h2>
+<h2 align="center"> ENTER </h2>
 
-Texto
+Ao pressionar a tecla ENTER, é comparado o array digitado com o array da palavra escolhida. É mostrado que duas letras estão na posição correta e uma letra pertence à palavra mas não está no lugar correto.
+
+![image](https://github.com/duduveit/Animely/assets/83614505/246c4a75-cb5f-4ec8-b8e4-c6114bbb3c4b)
 ***
 
-<h2 align="center"> Sample9 </h2>
+<h2 align="center"> Acertar palavra e mostrar estatísticas </h2>
 
-Texto
+Feita outra tentativa com a palavra "ANNIE", a palavra é descoberta, dessa forma, o jogo é ganho. 
+
+São exibidas as estatísticas ao lado, mostrando quantos jogos foram jogados, quantos foram ganhos, vitórias consecutivas e que foram necessárias duas tentativas para acertar a palavra.
+
+![image](https://github.com/duduveit/Animely/assets/83614505/c8990fad-83b5-401a-97a4-11ad4bd22663)
 ***
 
-<h2 align="center"> Sample10 </h2>
+<h2 align="center"> Segunda rodada após reiniciar </h2>
 
-Texto
+Após reiniciar, o jogo começa de novo, tendo as estatísticas salvas.
+
+![image](https://github.com/duduveit/Animely/assets/83614505/06709db2-8571-4eb4-899b-7bc68c72ebec)
 ***
 
-<h2 align="center"> Sample11 </h2>
+<h2 align="center"> Dica específica </h2>
 
-Texto
+Se só existir uma letra não descoberta, ao clicar em Dica, será revelada a letra faltante. 
+
+![image](https://github.com/duduveit/Animely/assets/83614505/713e498b-b7f9-4083-9fc6-bb8350f4ab4c)
 ***
 
-<h2 align="center"> Sample12 </h2>
+<h2 align="center"> Acerto na segunda rodada </h2>
 
-Texto
+A palavra "ROSE" foi descoberta e a segunda rodada ganha. São exibidas as estatísticas ao lado.
+
+![image](https://github.com/duduveit/Animely/assets/83614505/205c634b-b9e0-4f55-b93a-22f95ba80507)
 ***
 
-<h2 align="center"> Sample13 </h2>
+<h2 align="center"> Errar palavra na terceira rodada </h2>
 
-Texto
+Caso as tentativas se esgotam sem que a palavra tenha sido descoberta, o jogo é perdido. São exibidas as estatísticas ao lado e o Win Streak é zerado.
+
+![3](https://github.com/duduveit/Animely/assets/83614505/08079611-e15e-477f-b70b-afa7993e5e2f)
 ***
 
-<h2 align="center"> Sample14 </h2>
+<h2 align="center"> Acerto na quarta rodada </h2>
 
-Texto
+A palavra "HAWKEYE" foi descoberta e a quarta rodada ganha. São exibidas as estatísticas ao lado e o Win Streak recomeça em 1.
+
+![image](https://github.com/duduveit/Animely/assets/83614505/efff7323-9ec3-4668-bc07-6aeca5ca14b3)
 ***
 
-<h2 align="center"> Sample15 </h2>
+<h2 align="center"> Escrever letra em espaço escolhido </h2>
 
-Texto
+Utilizando as setas do teclado, é possível inserir letras na posição que o jogador desejar.
+
+![image](https://github.com/duduveit/Animely/assets/83614505/8a91283c-3a73-4055-9b40-7f0340dc5a5c)
 ***
 
-<h2 align="center"> Sample16 </h2>
+<h2 align="center"> Apagar letra </h2>
 
-Texto
+Ao pressionar a tecla BACKSPACE, a letra do espaço anterior ao atual é deletada, retornando uma posição.
+
+![image](https://github.com/duduveit/Animely/assets/83614505/a164b8b1-e9d6-42ad-96c5-6ff84d1233b2)
 ***
