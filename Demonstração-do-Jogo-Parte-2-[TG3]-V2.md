@@ -40,39 +40,47 @@ O jogo possui três scripts, o "KeyButtons.cs", que serve apenas para imprimir a
 
 ***
 
-<h2 align="center"> Sample2 </h2>
+<h2 align="center"> Escolher palavra </h2>
 
-Texto
+Existem duas listas, a "WordList", que contém os nomes dos personagens, e a "Categoria", quem contém os animes doas quais os personagens fazem parte, ambas têm o mesmo tamanho de 724 posições. Ao iniciar o jogo, um número aleatório entre 0 e 723 é escolhido e chamado de Index, este será usado para escolher a palavra secreta e sua respectiva categoria, por exemplo, WordList[Index] = "GOKU" e categoria[Index] = "Dragon Ball".
+
+Após a palavra secreta e sua categoria serem determinadas, será exibido na tela o nome do anime e analisado qual é o tamanho da palavra escolhida, que será salva como uma variável para a construção da interface do jogo.
 ***
 
-<h2 align="center"> Sample3 </h2>
+<h2 align="center"> Digitar palavra </h2>
 
-Texto
+As tentativas são organizadas em uma matriz 8x6, aonde as colunas são as letras (controladas pelo "LetterIndex") e as linhas são as tentativas (controladas pelo "WordIndex"), ambas começam em 0. Conforme as letras são escritas e apagadas, o LetterIndex aumenta e diminui respectivamente, quando uma tentativa é submetida, o WordIndex aumenta até chegar em 6, caso chegue em 6 significa que você não possui mais tentativas e perdeu o jogo.
+
+A função Update( ) detecta o estado atual do código por frame, sendo chamada a cada frame. Ademais, controla as iterações do teclado com o jogo e colore de rosa o espaço da próxima letra a ser digitada. Para controlar a posição da letra a ser inserida com as setas do teclado, a seta direita adiciona 1 no LetterIndex e a seta esquerda subtrai 1 do mesmo. Ao digitar uma letra no teclado ou pressionar uma tecla de comando (Por exemplo BACKSPACE para apagar uma letra), a função "SetLetter" é chamada, essa função escreve no LetterIndex atual a letra digitada e pula para o próximo LetterIndex, caso pressione BACKSPACE, a letra no espaço atual é substituída na matriz por um caractere vazio (" "), e o LetterIndex retrocede 1 espaço.
 ***
 
-<h2 align="center"> Sample4 </h2>
+<h2 align="center"> Compara palavra escolhida com palavra digitada </h2>
 
-Texto
+Ao pressionar ENTER, a função Enter( ) é chamada, ela verifica se a palavra é válida, ou seja, se possui um número de letras igual do Word.lenght (tamanho da palavra escolhida), caso contrário não acontece nada.
+
+Caso a palavra seja válida, é comparada letra por letra, por exemplo, se array[0] = "A" e ChosenWord[0] = "A", significa que são iguais, logo, a letra é pintada de verde. Caso as letras não batam, é feita outra varredura para tentar encontrar aquela letra em outro lugar da ChosenWord, por exemplo, array[0] = "A" e ChosenWord[4] = "A", significa que a letra existe na palavra mas não está no lugar certo, logo, a letra é pintada de amarelo. Se não se encaixar nem no primeiro nem no segundo caso, a letra não existe na palavra, sendo pintada de preto.
 ***
 
-<h2 align="center"> Sample5 </h2>
+<h2 align="center"> Dica </h2>
 
-Texto
+A Dica escolhe uma posição aleatória dentre as letras não descobertas e insere a letra correta na sua tentativa atual, adicionando uma variável chamada Unavailable, sendo esse um espaço que LetterIndex em nenhum dos casos pode acessar, para evitar que o jogador acidentalmente apague sua dica ou escreva por cima.
 ***
 
-<h2 align="center"> Sample6 </h2>
+<h2 align="center"> Créditos e Tutorial </h2>
 
-Texto
+As telas dos créditos e do tutorial são duas imagens na tela. Elas alteram entre os estados de Ativo e Inativo a partir de dois botões no canto superior direito, no qual estão escritos "TUTORIAL" e "CREDITO". Ao apertar um destes botões com o mouse, será mostrada a opção correspondente, para remover da tela basta clicar no mesmo botão novamente.
 ***
 
-<h2 align="center"> Sample7 </h2>
+<h2 align="center"> Estatísticas </h2>
 
-Texto
+As Estatísticas mostram o seu desempenho ao longo de múltiplas partidas jogadas, mostrando quantos jogos foram jogados (Games Played), quantos jogos foram ganhos (Acertos), a quantidade de jogos ganhos consecutivamente (Win Streak) e quantas tentativas foram necessárias para acertar a palavra, caso você tenha acertado. 
+
+Todas essas funções fazem parte do script "Estatiscas.cs", as variáveis de Win Streak, Acertos, Games Played e um array contendo em qual tentativa a palavra foi descoberta são atualizadas quando o jogo chega ao fim, seja pelo jogador não ter mais tentativas ou por ter acertado a palavra, e é exibida a tela mostrando as estatísticas junto da palavra que foi selecionada.
 ***
 
-<h2 align="center"> Sample8 </h2>
+<h2 align="center"> Início de um novo jogo </h2>
 
-Texto
+A função reiniciar( ) permite jogar o jogo múltiplas vezes, ela é exibida como um botão ao término de um jogo. Essa função apaga todas as alterações feitas anteriormente, com exceção das estatísticas, começando assim um novo jogo.
 ***
 
 <h1 align="center"> Demonstração do jogo </h1>
