@@ -44,7 +44,10 @@
 <ul>
   <li> <a href="https://github.com/duduveit/Animely/wiki/Defini%C3%A7%C3%A3o-de-demanda-de-desenvolvimento">Definição de demanda de desenvolvimento</a>
   <li> <a href="https://github.com/duduveit/Animely/wiki/Levantamento-de-requisitos">Levantamento de requisitos</a>
-  <li> <a href="link">Testes de execução</a>
+  <li> <a href="https://github.com/duduveit/Animely/wiki/Diagramas-UML">Diagramas UML</a>
+  <li> <a href="https://github.com/duduveit/Animely/wiki/Arquitetura-do-sistema">Arquitetura do sistema</a>
+  <li> <a href="https://github.com/duduveit/Animely/wiki/Demonstra%C3%A7%C3%A3o-do-jogo-Parte-1-%5BTG2%5D">Demonstração do jogo Parte 1 [TG2]</a>
+  <li> <a href="https://github.com/duduveit/Animely/wiki/Demonstra%C3%A7%C3%A3o-do-Jogo-Parte-2-%5BTG3%5D">Demonstração do Jogo Parte 2 [TG3]</a>
 </ul>
 
 </body>
